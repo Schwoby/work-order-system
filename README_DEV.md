@@ -2,7 +2,6 @@
 This branch tracks active development work that has not yet been merged into production. Use this branch to follow ongoing changes and review the current development status.
 
 ## Current Goals / Scope
-- 
 
 ### V0.5 WO Status States
 - Open and Closed are not enough

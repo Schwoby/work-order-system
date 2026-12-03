@@ -3,7 +3,7 @@ This branch tracks active development work that has not yet been merged into pro
 
 ## Current Goals / Scope
 
-### V0.5 WO Status States
+### V0.5 WO Status States & Profile Customization
 - Open and Closed are not enough
   - Paused/Postponed
   - Canceled

@@ -4,7 +4,13 @@ This branch tracks active development work that has not yet been merged into pro
 
 ## Current Goals / Scope
 
-### V0.5 Notifications
+### V0.5 WO Status States
+- Open and Closed are not enough
+  - Paused/Postponed
+  - Canceled
+  - maybe others
+
+### V0.6 Notifications
 - User-defined notifications, including but not limited to:
   - add methods of being notifed
   - pair methods with content type
@@ -21,6 +27,7 @@ This branch tracks active development work that has not yet been merged into pro
     - Push notification service, such as Pushover
 
 ## Active Focus
+- 
 
 ## Completed Work
 - 

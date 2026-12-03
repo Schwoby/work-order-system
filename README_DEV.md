@@ -3,7 +3,7 @@ This branch tracks active development work that has not yet been merged into pro
 
 ## Current Goals / Scope
 
-### V0.5 WO Status States & Profile Customization
+### V0.5 - Status States & Profile Customization
 - Open and Closed are not enough
   - Paused/Postponed
   - Canceled
@@ -22,7 +22,7 @@ This branch tracks active development work that has not yet been merged into pro
     - Monday
     - ect...
 
-### V0.6 Notifications
+### V0.6 - Notifications
 - User-defined notifications, including but not limited to:
   - add methods of being notifed
   - pair methods with content type
